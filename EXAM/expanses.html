@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Expense Tracker</h1>
+        </header>
+
+        <!-- Login / Signup -->
+        <div id="authScreen" class="auth-section">
+            <h2 id="authTitle">Login</h2>
+            <div class="error" id="errorMsg"></div>
+
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <input type="password" id="password" placeholder="Password (min 6 characters)" required>
+
+            <button id="authButton" onclick="login()">Login</button>
+
+            <a href="#" class="link" onclick="toggleAuth()">Don't have an account? Sign Up</a>
+        </div>
+
+        <!-- Dashboard -->
+        <div id="dashboard" class="dashboard hidden">
+            <button class="logout secondary-btn" onclick="logout()">Logout</button>
+
+            <h2>Welcome, <span id="userName" style="color:#4a6cf7; font-weight:600;"></span>!</h2>
+
+            <h2>Add New Expense</h2>
+            <div class="error" id="addError"></div>
+
+            <div class="form-row">
+                <input type="text" id="expName" placeholder="Expense Name" required>
+                <input type="number" id="expAmount" placeholder="Amount" step="0.01" required>
+                <input type="date" id="expDate" required>
+                <select id="expCategory">
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Entertainment">Entertainment</option>
+                    <option value="Bills">Bills</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <button onclick="addExpense()">Add Expense</button>
+         
+            <div class="filter-row">
+                <select id="filterCategory" onchange="displayExpenses()">
+                    <option value="">All Categories</option>
+                    <option value="Food">Food</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Entertainment">Entertainment</option>
+                    <option value="Bills">Bills</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <select id="sortDate" onchange="displayExpenses()">
+                    <option value="desc">Descending (Newest First)</option>
+                    <option value="asc">Ascending (Oldest First)</option>
+                </select>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Date</th>
+                        <th>Category</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="expensesTable"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

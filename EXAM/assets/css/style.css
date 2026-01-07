@@ -1,0 +1,163 @@
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      overflow: hidden;
+    }
+
+    header {
+      background: #4a6cf7;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    h2 {
+      color: #444;
+      margin: 30px 0 15px;
+      font-weight: 500;
+      text-align: center;
+    }
+
+    .auth-section, .dashboard {
+      padding: 40px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 16px;
+      box-sizing: border-box;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #4a6cf7;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 17px;
+      cursor: pointer;
+      margin: 15px 0;
+    }
+
+    button:hover {
+      background: #3a5ce6;
+    }
+
+    .secondary-btn {
+      background: #6c757d;
+    }
+
+    .secondary-btn:hover {
+      background: #5a6268;
+    }
+
+    .link {
+      display: block;
+      text-align: center;
+      color: #4a6cf7;
+      text-decoration: none;
+      margin-top: 15px;
+      font-size: 15px;
+    }
+
+    .link:hover {
+      text-decoration: underline;
+    }
+
+    .error {
+      color: #e74c3c;
+      text-align: center;
+      margin: 10px 0;
+      font-size: 14px;
+    }
+
+    /* .filter-row {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin: 25px 0;
+    } */
+
+    /* .filter-row select {
+      flex: 1;
+      min-width: 180px;
+    } */
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th {
+      background: #4a6cf7;
+      color: white;
+      padding: 15px;
+      text-align: left;
+    }
+
+    td {
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+    }
+    tr:hover {
+      background-color: #f0f4ff;
+    }
+
+    .actions button {
+      padding: 8px 14px;
+      margin: 0 5px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .edit-btn {
+      background: #ffc107;
+      color: #333;
+    }
+
+    .edit-btn:hover {
+      background: #e0a800;
+    }
+
+    .delete-btn {
+      background: #dc3545;
+      color: white;
+    }
+
+    .delete-btn:hover {
+      background: #c82333;
+    }
+
+    .logout {
+      float: right;
+      width: auto;
+      padding: 10px 20px;
+      font-size: 15px;
+    }
+
+    .hidden {
+      display: none;
+    }
